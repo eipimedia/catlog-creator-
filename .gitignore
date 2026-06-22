@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+data/
+data/
+storage/*
+!storage/.gitkeep
+server*.log
+nohup.out
+_p.jpg
+_g.jpg
+_sample_*.jpg
+tryon-server/__pycache__/
